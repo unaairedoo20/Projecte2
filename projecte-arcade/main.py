@@ -1,4 +1,3 @@
-
 import jocs
 
 while True:
@@ -20,4 +19,4 @@ while True:
         break
 
     else:
-        print("Error: opció incorrecta.")
+        print("Opció incorrecta.")
