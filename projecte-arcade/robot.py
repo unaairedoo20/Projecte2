@@ -1,5 +1,10 @@
-
 import random
 
-def jugada():
-    return random.choice(["pedra", "paper", "tisora"])
+
+class robot:
+    name = "machine"
+    game = ["pedra","paper","tisora"]
+
+    def playing(self):
+        choice = random.choice(self.game)
+        return choice
